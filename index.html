@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Day in New York</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #f472b6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      text-align: center;
+      padding: 4rem 1rem 3rem;
+      border-bottom: 1px solid #334155;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(to bottom, var(--accent), var(--accent2));
+      border-radius: 3px;
+    }
+    .event {
+      position: relative;
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid #334155;
+    }
+    .event::before {
+      content: '';
+      position: absolute;
+      left: -2.35rem;
+      top: 1.5rem;
+      width: 12px;
+      height: 12px;
+      background: var(--accent);
+      border-radius: 50%;
+      border: 2px solid var(--bg);
+    }
+    .time {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.25rem;
+    }
+    .event h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+    .event p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .tag {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--accent);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      margin-top: 0.75rem;
+    }
+    .tips {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.5rem;
+      border: 1px solid #334155;
+      margin-top: 2rem;
+    }
+    .tips h2 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .tips ul {
+      list-style: none;
+    }
+    .tips li {
+      color: var(--muted);
+      padding: 0.35rem 0;
+      padding-left: 1.25rem;
+      position: relative;
+    }
+    .tips li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      color: var(--accent2);
+    }
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>One Day in New York</h1>
+    <p>A curated itinerary to make the most of 24 hours in the city that never sleeps.</p>
+  </header>
+
+  <div class="container">
+    <div class="timeline">
+      <div class="event">
+        <div class="time">7:00 AM — 8:30 AM</div>
+        <h2>Breakfast at a Classic Diner</h2>
+        <p>Start your day with a stack of pancakes or a NYC bagel at a neighborhood diner. Try <strong>Ess-a-Bagel</strong> or a local spot near your hotel.</p>
+        <span class="tag">Food</span>
+      </div>
+
+      <div class="event">
+        <div class="time">9:00 AM — 11:00 AM</div>
+        <h2>Walk the Brooklyn Bridge</h2>
+        <p>Stroll across the iconic Brooklyn Bridge for stunning skyline views. Start from the Brooklyn side and walk towards Manhattan for the best photo angles.</p>
+        <span class="tag">Sightseeing</span>
+      </div>
+
+      <div class="event">
+        <div class="time">11:30 AM — 1:00 PM</div>
+        <h2>Explore Lower Manhattan</h2>
+        <p>Visit the 9/11 Memorial & Museum, then walk through Wall Street and see the Charging Bull statue. The area is packed with history.</p>
+        <span class="tag">History</span>
+      </div>
+
+      <div class="event">
+        <div class="time">1:00 PM — 2:30 PM</div>
+        <h2>Lunch in Chinatown or Little Italy</h2>
+        <p>Grab dim sum in Chinatown or a classic slice of pizza at <strong>Joe's Pizza</strong> on Carmine Street. Both neighborhoods are a short walk apart.</p>
+        <span class="tag">Food</span>
+      </div>
+
+      <div class="event">
+        <div class="time">3:00 PM — 5:00 PM</div>
+        <h2>Central Park</h2>
+        <p>Spend a relaxing afternoon in Central Park. Walk the Mall, visit Bethesda Terrace, and watch the street performers near Bethesda Fountain.</p>
+        <span class="tag">Nature</span>
+      </div>
+
+      <div class="event">
+        <div class="time">5:30 PM — 6:30 PM</div>
+        <h2>Times Square</h2>
+        <p>Experience the neon energy of Times Square. It is touristy, but worth seeing once. Snap a few photos and people-watch.</p>
+        <span class="tag">Iconic</span>
+      </div>
+
+      <div class="event">
+        <div class="time">7:00 PM — 8:30 PM</div>
+        <h2>Dinner in the West Village</h2>
+        <p>Head to the West Village for a quieter, charming dinner. Try <strong>Morandi</strong> for Italian or wander Bleecker Street for options.</p>
+        <span class="tag">Food</span>
+      </div>
+
+      <div class="event">
+        <div class="time">9:00 PM — 10:30 PM</div>
+        <h2>Top of the Rock or Empire State</h2>
+        <p>End your day with a nighttime view of the city. <strong>Top of the Rock</strong> offers the best view of the Empire State Building itself.</p>
+        <span class="tag">Views</span>
+      </div>
+    </div>
+
+    <div class="tips">
+      <h2>Quick Tips</h2>
+      <ul>
+        <li>Wear comfortable shoes — you will walk a lot.</li>
+        <li>Buy a MetroCard or use OMNY for quick subway rides between stops.</li>
+        <li>Book Top of the Rock tickets online in advance.</li>
+        <li>Download offline Google Maps in case signal drops underground.</li>
+        <li>Bring a portable charger for your phone.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    Built for a perfect day in NYC.
+  </footer>
+</body>
+</html>
