@@ -1,0 +1,13 @@
+# Render Blueprint for a static HTML site
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: static
+    name: one-day-in-nyc
+    runtime: static
+    plan: starter
+    region: oregon
+    branch: main
+    autoDeploy: true
+    previewsEnabled: true
+    buildCommand: ""
+    staticPublishPath: .
